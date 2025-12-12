@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: merton-hedging
+Version: 0.1.0
+Summary: Delta hedging study under GBM vs Merton jump-diffusion
+Requires-Python: >=3.9
+Requires-Dist: numpy
+Requires-Dist: matplotlib
